@@ -3,7 +3,7 @@ Section: admin
 Priority: extra
 Maintainer: Steve McIntyre <93sam@debian.org>
 Build-Depends: debhelper (>= 10)
-Standards-Version: 3.9.5
+Standards-Version: 4.5.0
 Vcs-Browser: http://git.einval.com/cgi-bin/gitweb.cgi?p=fake-hwclock.git
 Vcs-Git: http://git.einval.com/git/fake-hwclock.git
 
