@@ -5,6 +5,7 @@ fake-hwclock (0.12) unstable; urgency=medium
   * Update Standards-Version to 4.5.0
   * Update VCS URLs to use https
   * Document the source format in debian/source/format
+  * Switch top Priority: optional
 
  -- Steve McIntyre <93sam@debian.org>  Fri, 01 May 2020 16:31:23 +0100
 

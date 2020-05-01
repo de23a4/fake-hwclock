@@ -1,6 +1,6 @@
 Source: fake-hwclock
 Section: admin
-Priority: extra
+Priority: optional
 Maintainer: Steve McIntyre <93sam@debian.org>
 Build-Depends: debhelper (>= 10)
 Standards-Version: 4.5.0
