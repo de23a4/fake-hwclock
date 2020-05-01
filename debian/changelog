@@ -1,3 +1,10 @@
+fake-hwclock (0.12) unstable; urgency=medium
+
+  * Remove build-dependency on dh-system. Closes: #958586
+    Just build-dep on a new enough version of debhelper instead
+
+ -- Steve McIntyre <93sam@debian.org>  Fri, 01 May 2020 16:31:23 +0100
+
 fake-hwclock (0.11) unstable; urgency=medium
 
   * Change the sanity checking behaviour on save. Rather than disallowing
