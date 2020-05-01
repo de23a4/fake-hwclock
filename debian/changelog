@@ -6,6 +6,7 @@ fake-hwclock (0.12) unstable; urgency=medium
   * Update VCS URLs to use https
   * Document the source format in debian/source/format
   * Switch top Priority: optional
+  * Tweak the systemd service file to add Before=shutdown.target
 
  -- Steve McIntyre <93sam@debian.org>  Fri, 01 May 2020 16:31:23 +0100
 
