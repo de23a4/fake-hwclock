@@ -1,0 +1,4 @@
+# fake-hwclock-save.service is supposed to be run at shutdown
+fake-hwclock: systemd-service-file-refers-to-unusual-wantedby-target shutdown.target [lib/systemd/system/fake-hwclock-save.service]
+# fake-hwclock.init covers both -load.service and -save.service
+fake-hwclock: package-supports-alternative-init-but-no-init.d-script [lib/systemd/system/fake-hwclock-*.service]
