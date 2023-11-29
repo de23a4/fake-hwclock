@@ -1,3 +1,16 @@
+fake-hwclock (0.13) UNRELEASED; urgency=medium
+
+  [ Gioele Barabucci ]
+  * Packaging updates (Closes: #1049363)
+    * Move to debhelper 13
+    * Update standards version to 4.6.2, no changes needed
+    * Specify Rules-Requires-Root: no
+    * Remove outdated postinst code for updates from v0.1
+    * Fix trailing whitespace in an old changelog entry
+  * Add systemd timers. Closes: #858023, #982312
+
+ -- Steve McIntyre <93sam@debian.org>  Wed, 29 Nov 2020 21:15:23 +0100
+
 fake-hwclock (0.12) unstable; urgency=medium
 
   * Remove build-dependency on dh-system. Closes: #958586
