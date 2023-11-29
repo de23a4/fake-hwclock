@@ -6,7 +6,7 @@ Before=shutdown.target
 
 [Service]
 Type=oneshot
-ExecStart=/sbin/fake-hwclock save
+ExecStart=/usr/sbin/fake-hwclock save
 
 [Install]
 WantedBy=shutdown.target

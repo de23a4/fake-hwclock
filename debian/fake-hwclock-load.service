@@ -7,7 +7,7 @@ Before=sysinit.target
 [Service]
 EnvironmentFile=-/etc/default/fake-hwclock
 Type=oneshot
-ExecStart=/sbin/fake-hwclock load $FORCE
+ExecStart=/usr/sbin/fake-hwclock load $FORCE
 
 [Install]
 WantedBy=sysinit.target
