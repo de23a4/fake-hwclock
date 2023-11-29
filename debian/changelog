@@ -1,4 +1,4 @@
-fake-hwclock (0.13) UNRELEASED; urgency=medium
+fake-hwclock (0.13) unstable; urgency=medium
 
   [ Gioele Barabucci ]
   * Packaging updates (Closes: #1049363)
@@ -12,7 +12,7 @@ fake-hwclock (0.13) UNRELEASED; urgency=medium
   [ Chris Hofstaedtler ]
   * Install into /usr/sbin instead of /sbin. Closes: #1056945
 
- -- Steve McIntyre <93sam@debian.org>  Wed, 29 Nov 2020 21:15:23 +0100
+ -- Steve McIntyre <93sam@debian.org>  Wed, 29 Nov 2023 21:15:23 +0100
 
 fake-hwclock (0.12) unstable; urgency=medium
 
