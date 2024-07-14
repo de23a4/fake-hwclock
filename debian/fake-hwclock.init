@@ -17,11 +17,6 @@ set -e
 # Include core init functions if needed
 . /lib/lsb/init-functions
 
-PARAM=/etc/default/fake-hwclock
-if [ -f $PARAM ]; then
-    . "$PARAM"
-fi
-
 case "${1:-}" in
   stop|reload|restart|force-reload)
         echo "Stopping fake hwclock: saving system time."
@@ -29,7 +24,7 @@ case "${1:-}" in
 
   start)
         echo "Starting fake hwclock: loading system time."
-        fake-hwclock load $FORCE ;;
+        fake-hwclock load;;
 
   *)
         echo "Usage: ${0:-} {start|stop|status|restart|reload|force-reload}" >&2

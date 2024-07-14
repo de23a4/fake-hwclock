@@ -10,21 +10,27 @@
 #
 # License: GPLv2, see COPYING
 
-if [ "$FILE"x = ""x ] ; then
-    FILE=/etc/fake-hwclock.data
-fi
-
 # Midnight on the day of this release, used as a sanity check when
 # saving
 HWCLOCK_EPOCH="2016-04-15 00:00:00"
 HWCLOCK_EPOCH_SEC="1460678400"
+
+# Set defaults
+PARAM=/etc/default/fake-hwclock
+FORCE=false
+FILE=/etc/fake-hwclock.data
+
+# Read our config file if it exists, allowing override of those
+# defaults.
+if [ -f $PARAM ]; then
+    . "$PARAM"
+fi
 
 COMMAND=$1
 if [ "$COMMAND"x = ""x ] ; then
     COMMAND="save"
 fi
 
-FORCE=false
 if [ "$2"x = "force"x ] ; then
     FORCE=true
 fi
@@ -33,7 +39,7 @@ case $COMMAND in
     save)
         if [ -e $FILE ] ; then
             NOW_SEC=$(date -u '+%s')
-            if $FORCE || [ $NOW_SEC -ge $HWCLOCK_EPOCH_SEC ] ; then
+            if [ "$FORCE"x != "false"x ] || [ $NOW_SEC -ge $HWCLOCK_EPOCH_SEC ] ; then
                 date -u '+%Y-%m-%d %H:%M:%S' > $FILE
             else
 		echo "Time travel detected!"
@@ -50,7 +56,7 @@ case $COMMAND in
             SAVED="$(cat $FILE)"
             SAVED_SEC=$(date -u -d "$SAVED" '+%s')
             NOW_SEC=$(date -u '+%s')
-            if $FORCE || [ $NOW_SEC -le $SAVED_SEC ] ; then
+            if [ "$FORCE"x = "false"x ] || [ $NOW_SEC -le $SAVED_SEC ] ; then
                 date -u -s "$SAVED"
             else
                 echo "Current system time: $(date -u '+%Y-%m-%d %H:%M:%S')"
