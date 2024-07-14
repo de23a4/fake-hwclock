@@ -2,6 +2,7 @@ fake-hwclock (0.14) unstable; urgency=medium
 
   * Fix up remaining things installed outside of /usr.
     Closes: #1073737
+  * Update paths listed in the man page to point to /usr.
 
  -- Steve McIntyre <93sam@debian.org>  Sun, 14 Jul 2024 17:42:20 +0100
 
