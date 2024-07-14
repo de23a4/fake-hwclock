@@ -1,1 +1,1 @@
-/dev/null lib/systemd/system/fake-hwclock.service
+/dev/null usr/lib/systemd/system/fake-hwclock.service
