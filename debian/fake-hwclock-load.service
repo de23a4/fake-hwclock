@@ -2,7 +2,7 @@
 Description=Restore the current clock
 Documentation=man:fake-hwclock(8)
 DefaultDependencies=no
-Before=sysinit.target
+Before=systemd-fsck-root.service
 
 [Service]
 Type=oneshot
